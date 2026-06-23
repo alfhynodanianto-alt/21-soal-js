@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soal 14</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .title {
+            color: green;
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">BUKA DI CONSOLE</div>
+
+    <script>
+        const cekKelulusan = () => {
+            const nilai = parseFloat(prompt("masukan angka :"));
+            const pesan = nilai >= 100 ? "selamat anda lulus" : "yahahah hayuukkk";
+            
+            console.log(pesan);
+            alert(pesan);
+        };
+
+        cekKelulusan();
+    </script>
+</body>
+</html>
